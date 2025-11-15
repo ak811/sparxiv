@@ -1,0 +1,54 @@
+# -----------------
+# Python
+# -----------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# -----------------
+# Virtual Environments
+# -----------------
+.env
+.venv
+env/
+venv/
+.ipynb_checkpoints/
+
+# -----------------
+# Data (big files should not go to Git)
+# -----------------
+data/
+
+# -----------------
+# Spark / PySpark
+# -----------------
+spark-warehouse/
+metastore_db/
+.derby/
+
+# -----------------
+# OS / Editor
+# -----------------
+.DS_Store
+*.swp
+*.swo
+*.bak
+
+# -----------------
+# Jupyter / VSCode
+# -----------------
+*.ipynb_checkpoints
+.vscode/
+*.log
+reports/ml_sample/query_topK.csv/_SUCCESS
+reports/ml_sample/query_topK.csv/._SUCCESS.crc
+reports/ml_sample/query_topK.csv/.part-00000-422a3a1a-5ccb-407d-8959-a0716b915af9-c000.csv.crc
+reports/ml_sample/recs_topk.csv/_SUCCESS
+reports/ml_sample/recs_topk.csv/._SUCCESS.crc
+reports/ml_sample/recs_topk.csv/.part-00000-675981a5-dd53-4f18-a67f-fad841774de7-c000.csv.crc
+reports/ml_sample/query_topK.csv/.part-00000-6c114f44-79af-4154-8c6c-3db7cb204afe-c000.csv.crc
